@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the manuscript and this release."
+title: "Benchmarking heterogeneous graph learning for compound-disease association prediction in Traditional Chinese Medicine: a Guizhi Tang case study"
+authors:
+  - family-names: Du
+    given-names: Yazhou
+    orcid: https://orcid.org/0009-0002-4398-1289
+  - family-names: Luan
+    given-names: Feng
+    orcid: https://orcid.org/0009-0002-5436-4494
+year: 2026
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/Lowryyyy/Guizhi-Graph-Benchmark"
+url: "https://github.com/Lowryyyy/Guizhi-Graph-Benchmark"
+type: software
+keywords:
+  - Guizhi Tang
+  - heterogeneous graph neural network
+  - network pharmacology
+  - knowledge graph
+  - benchmark
+  - pathway enrichment
+  - molecular docking
+  - traditional Chinese medicine

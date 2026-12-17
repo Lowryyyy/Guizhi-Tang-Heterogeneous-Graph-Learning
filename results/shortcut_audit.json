@@ -1,0 +1,10 @@
+{
+  "n_labels": 154,
+  "labels_with_target_bridge": 152,
+  "labels_with_drug_bridge": 147,
+  "labels_with_target_and_drug_bridge": 147,
+  "fraction_labels_with_target_bridge": 0.987012987012987,
+  "labels_connected_by_synthetic_drug_edges": 152,
+  "fraction_connected_by_synthetic_drug_edges": 0.987012987012987,
+  "note": "A synthetic drug-layer construction that infers drug-treats-disease edges from shared targets is evaluated here: the audit counts how many known compound-disease labels would be connected through such circular drug bridges."
+}
